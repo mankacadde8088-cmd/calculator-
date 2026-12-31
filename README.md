@@ -43,6 +43,23 @@ Total Amount = $1,000 + $100 = $1,100
 ## Technologies Used
 - Python 3
 
+
+## Compound Interest (Coming Soon)
+
+A future version of this project may include compound interest calculations.
+
+The compound interest formula is:
+
+**A = P × (1 + R/100)^T**
+
+Where:
+- **P:** Initial principal amount.
+- **R:** Annual interest rate.
+- **T:** Time in years.
+- **A:** Final amount after compound interest.
+
+This feature is planned as an enhancement to the current simple interest calculator.
+
 ## How to Run the Project
 
 1. Clone or download this repository.
